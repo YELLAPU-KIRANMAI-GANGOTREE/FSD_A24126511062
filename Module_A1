@@ -1,0 +1,36 @@
+name = input("Name: ")
+role = input("Role: ")
+city = input("City: ")
+
+lines = [f"Name: {name}", f"Role: {role}", f"City: {city}"]
+width = max(len(line) for line in lines)
+
+print("+" + "-" * (width + 2) + "+")
+for line in lines:
+    print("| " + line.ljust(width) + " |")
+print("+" + "-" * (width + 2) + "+")
+
+# Conversion factors
+km_to_miles = 0.621371
+kg_to_lb = 2.20462
+usd_to_inr = 83.5 ]
+
+print("\nConverter")
+print("1. km to miles")
+print("2. kg to pounds")
+print("3. USD to INR")
+print("4. Celsius to Fahrenheit")
+
+choice = input("Choose 1-4: ")
+value = float(input("Enter value: "))
+
+if choice == "1":
+    print(value, "km =", round(value * km_to_miles, 2), "miles")
+elif choice == "2":
+    print(value, "kg =", round(value * kg_to_lb, 2), "lb")
+elif choice == "3":
+    print(value, "USD =", round(value * usd_to_inr, 2), "INR")
+elif choice == "4":
+    print(value, "C =", round(value * 9 / 5 + 32, 2), "F")
+else:
+    print("Invalid choice")
